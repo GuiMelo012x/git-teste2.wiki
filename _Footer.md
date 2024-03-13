@@ -1,1 +1,1 @@
-Esta Wiki é apenas um teste para aprender sobre o Github no curso Git e Github - do prático ao avançado da hora de codar.
+Esta Wiki é apenas um teste para aprender sobre o Github no curso Git e Github - do prático ao avançado da Hora de Codar.
