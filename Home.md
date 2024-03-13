@@ -1,4 +1,4 @@
-Welcome to the git-teste2 wiki!
+Wiki de Teste
 
 ## Seção de Bugs Conhecidos
 [bug 1](bug1.com)
