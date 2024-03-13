@@ -1,0 +1,1 @@
+Ao clicar, vai pra página inicial.
